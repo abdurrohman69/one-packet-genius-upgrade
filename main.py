@@ -27,6 +27,12 @@ OUTPUT_PATH = "/output/entry.txt"
 # Drafts. Each is one sentence proposing a single upgrade.
 # ---------------------------------------------------------------------------
 CANDIDATES = [
+    # Champion after round 1 (rank 1843/2408): crisp-bottomed noodle cake
+    # flooded with broth -- exact timing, amber crackle, hiss, texture flip.
+    "Boil the noodles 45 seconds shy, press them into an oiled pan until "
+    "the base turns amber and crackling, then flood with broth so it "
+    "hisses as crisp edges melt into chewy strands.",
+
     # Blooming the seasoning in hot oil (a tadka-style trick): the dry
     # spice mix fries, crackles and turns glossy before any water goes in.
     "Bloom the seasoning in smoking-hot oil with a smashed garlic clove "
@@ -54,6 +60,7 @@ SENSORY_WORDS = {
     "smoking-hot", "crackles", "glossy", "garlicky", "slick", "spice",
     "blacken", "smoke", "sweetness", "gold", "springy", "thick", "nutty",
     "silky", "sour", "aroma", "hiss", "sizzle", "char", "fragrant",
+    "amber", "crackling", "hisses", "crisp", "chewy",
 }
 
 # The obvious additions the brief explicitly wants us to move past
@@ -66,6 +73,7 @@ CLICHE_WORDS = {
 ACTION_VERBS = {
     "bloom", "char", "toast", "whisk", "fry", "sear", "glaze", "simmer",
     "brown", "caramelise", "caramelize", "infuse", "reduce", "deglaze",
+    "boil", "press", "flood",
 }
 
 
